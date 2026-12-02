@@ -16,28 +16,38 @@ while volume_used == str("liters"):
             gallons =  liters_gal * .264172 
             print(f"Your tank holds {gallons} gallons")
             print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+           #adding 4 examples of users input, for how many miles they drive. then averaging it 
             mile_avg = []
-            mile_avg.append(int(input("First value:")))
-            mile_avg.append(int(input("Secons value:")))
-            mile_avg.append(int(input("Third value:")))
-            mile_avg.append(int(input("Fourth value:")))
+            mile_avg.append(int(float(input("First value:"))))
+            mile_avg.append(int(float(input("Second value:"))))
+            mile_avg.append(int(float(input("Third value:"))))
+            mile_avg.append(int(float(input("Fourth value:"))))
+            #a calculation which adds up users inputs into a list and averages them out
+            final_mile_avg = sum(mile_avg) / len(mile_avg)
+            print(f"Your average mile is {final_mile_avg}")
+            print("Now we will calculate your final MPG")
+            mpg = final_mile_avg / gallons 
+            print(f"Your MPG is {mpg}")
+            break 
     if liters_conf == str("no") or str("n") or str("N"):
 
-
+    
 #gives calculation of liters to gallons
-        gal = f"You have {liters} gallons in your gas tank"
-    print(gal)
+        thanks = "Thank you for participation "
+        print(thanks)
 if volume_used == str("gallons") or str("Gallons"):
     gal_conf = int(float(input("How many gallons does your tank hold?")))
+    #making sure no negative value is given
     while gal_conf <= 0:
         print("redo")
         gal_conf = int(float(input("How many gallons does your tank hold?")))
     if gal_conf >= 0:
         print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+       #finiding the 4 recent miles driven before tank ran out, then averaging
         mile_avg = []
-        mile_avg.append(int(input("First value:")))
-        mile_avg.append(int(input("Secons value:")))
-        mile_avg.append(int(input("Third value:")))
-        mile_avg.append(int(input("Fourth value:")))
+        mile_avg.append(int(float(input("First value:"))))
+        mile_avg.append(int(float(input("Second value:"))))
+        mile_avg.append(int(float(input("Third value:"))))
+        mile_avg.append(int(float(input("Fourth value:"))))
         final_mile_avg = sum(mile_avg) / len(mile_avg)
         print(f"Your average mile is {final_mile_avg}")
