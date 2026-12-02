@@ -15,8 +15,12 @@ while volume_used == str("liters"):
         if liters_gal >= 0:
             gallons =  liters_gal * .264172 
             print(f"Your tank holds {gallons} gallons")
-            print("Now we will calculate the average miles you drive")
+            print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
             mile_avg = []
+            mile_avg.append(int(input("First value:")))
+            mile_avg.append(int(input("Secons value:")))
+            mile_avg.append(int(input("Third value:")))
+            mile_avg.append(int(input("Fourth value:")))
     if liters_conf == str("no") or str("n") or str("N"):
 
 
@@ -31,9 +35,9 @@ if volume_used == str("gallons") or str("Gallons"):
     if gal_conf >= 0:
         print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
         mile_avg = []
-        mile_avg.append(input("First value:"))
-        mile_avg.append(input("Secons value:"))
-        mile_avg.append(input("Third value:"))
-        mile_avg.append(input("Fourth value:"))
-        final_mile_avg = sum(mile_avg) /len(mile_avg)
+        mile_avg.append(int(input("First value:")))
+        mile_avg.append(int(input("Secons value:")))
+        mile_avg.append(int(input("Third value:")))
+        mile_avg.append(int(input("Fourth value:")))
+        final_mile_avg = sum(mile_avg) / len(mile_avg)
         print(f"Your average mile is {final_mile_avg}")
