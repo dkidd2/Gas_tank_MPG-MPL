@@ -7,20 +7,33 @@ while volume_used == str("liters"):
     liters_conf = input("would you like to convert to gallons?")
     while liters_conf == str("yes") or str("y") or str("Y"):
 #obtaining how many liters their tank holds
-        liters = int(float(input("How many liters does your tank hold?")))
+        liters_gal = int(float(input("How many liters does your tank hold?")))
 #made it so the value cannot be 0 or a negative number. If it is it redos the code until a positive number is inputted
-        while liters <= 0:
+        while liters_gal <= 0:
             print("redo")     
-        liters = int(float(input("How many liters does your tank hold?")))
-        liters *= .264172
-        
+            liters_gal = int(float(input("How many liters does your tank hold?")))
+        if liters_gal >= 0:
+            gallons =  liters_gal * .264172 
+            print(f"Your tank holds {gallons} gallons")
+            print("Now we will calculate the average miles you drive")
+            mile_avg = []
     if liters_conf == str("no") or str("n") or str("N"):
 
+
 #gives calculation of liters to gallons
-    gal = f"You have {liters} gallons in your gas tank"
+        gal = f"You have {liters} gallons in your gas tank"
     print(gal)
 if volume_used == str("gallons") or str("Gallons"):
     gal_conf = int(float(input("How many gallons does your tank hold?")))
     while gal_conf <= 0:
         print("redo")
         gal_conf = int(float(input("How many gallons does your tank hold?")))
+    if gal_conf >= 0:
+        print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+        mile_avg = []
+        mile_avg.append(input("First value:"))
+        mile_avg.append(input("Secons value:"))
+        mile_avg.append(input("Third value:"))
+        mile_avg.append(input("Fourth value:"))
+        final_mile_avg = sum(mile_avg) /len(mile_avg)
+        print(f"Your average mile is {final_mile_avg}")
