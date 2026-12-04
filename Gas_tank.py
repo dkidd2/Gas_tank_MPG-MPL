@@ -12,7 +12,7 @@ while volume_used == str("liters"):
 #obtaining how many liters their tank holds
         liters_gal = int(float(input("How many liters does your tank hold?")))
 #made it so the value cannot be 0 or a negative number. If it is it redos the code until a positive number is inputted
-        while liters_gal <= 0:
+        while liters_gal < 0:
             print("redo")     
             liters_gal = int(float(input("How many liters does your tank hold?")))
         if liters_gal >= 0:
@@ -55,7 +55,7 @@ while volume_used == str("liters"):
 if volume_used == str("gallons") or str("Gallons"):
     gal_conf = int(float(input("How many gallons does your tank hold?")))
     #making sure no negative value is given
-    while gal_conf <= 0:
+    while gal_conf < 0:
         print("redo")
         gal_conf = int(float(input("How many gallons does your tank hold?")))
     if gal_conf >= 0:
