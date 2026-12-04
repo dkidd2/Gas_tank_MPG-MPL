@@ -1,4 +1,6 @@
 #obtaining how much gas their gas tank holds
+def mile_per_gal(mpg):
+    mpg= int(float(final_mile_avg / gallons))
 print("Hello, im here to calculate your miler per gallon (MPG) or miles per liter (MPL)")
 #asking what type of unit meausre thier gas tank uses
 volume_used = str(input("Is your tank in liters or gallons?"))
@@ -16,22 +18,30 @@ while volume_used == str("liters"):
             gallons =  liters_gal * .264172 
             print(f"Your tank holds {gallons} gallons")
             print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
-           #adding 4 examples of users input, for how many miles they drive. then averaging it 
+           #adding 4 examples of users input, for how many miles they drive. then averaging it
             mile_avg = []
             mile_avg.append(int(float(input("First value:"))))
             mile_avg.append(int(float(input("Second value:"))))
             mile_avg.append(int(float(input("Third value:"))))
-            mile_avg.append(int(float(input("Fourth value:"))))
-            #a calculation which adds up users inputs into a list and averages them out
+            mile_avg.append(int(float(input("Fourth value:")))) 
             final_mile_avg = sum(mile_avg) / len(mile_avg)
+            #a calculation which adds up users inputs into a list and averages them out
             print(f"Your average mile is {final_mile_avg}")
             print("Now we will calculate your final MPG")
-            mpg = final_mile_avg / gallons 
-            print(f"Your MPG is {mpg}")
+            mil_g = final_mile_avg / gallons
+            print(f"Your MPG is {mil_g}")
             break 
+        break
     if liters_conf == str("no") or str("n") or str("N"):
-
-    
+        print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+        mile_avg = []
+        mile_avg.append(int(float(input("First value:"))))
+        mile_avg.append(int(float(input("Second value:"))))
+        mile_avg.append(int(float(input("Third value:"))))
+        mile_avg.append(int(float(input("Fourth value:")))) 
+        final_mile_avg = sum(mile_avg) / len(mile_avg)
+        print(f"Your average mile is {final_mile_avg}")
+        print("Now we will calculate your final MPL")
 #gives calculation of liters to gallons
         thanks = "Thank you for participation "
         print(thanks)
