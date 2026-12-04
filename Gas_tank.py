@@ -17,8 +17,8 @@ while volume_used == str("liters"):
         if liters_gal >= 0:
             gallons =  liters_gal * .264172 
             print(f"Your tank holds {gallons} gallons")
-            print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
-           #adding 4 examples of users input, for how many miles they drive. then averaging it
+            print("Now we will calculate the average miles you drive. You will give 4 input values, one at a time")
+           #adding a list and asks for 4 examples of users input, for how many miles they drive. then averaging it
             mile_avg = []
             mile_avg.append(int(float(input("First value:"))))
             mile_avg.append(int(float(input("Second value:"))))
@@ -35,7 +35,7 @@ while volume_used == str("liters"):
     #having trouble implementing this area in that does not do the conversion 
     if liters_conf == str("n") or str("no") or str("No"):
      liters_gal = int(float(input("How many liters does your tank hold?")))
-     print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+     print("Now we will calculate the average miles you drive. You will give 4 input values, one at a time")
      mile_avg = []
      mile_avg.append(int(float(input("First value:"))))
      mile_avg.append(int(float(input("Second value:"))))
@@ -58,7 +58,7 @@ if volume_used == str("gallons") or str("Gallons"):
         print("redo")
         gal_conf = int(float(input("How many gallons does your tank hold?")))
     if gal_conf >= 0:
-        print("Now we will calculate the averagve miles you drive. You will give 4 input values, one at a time")
+        print("Now we will calculate the average miles you drive. You will give 4 input values, one at a time")
        #finiding the 4 recent miles driven before tank ran out, then averaging
         mile_avg = []
         mile_avg.append(int(float(input("First value:"))))
